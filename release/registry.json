@@ -18,6 +18,15 @@
       "commit_message": "v2: bổ sung quy tắc phân mức P1/P2/P3, điều kiện escalate, ví dụ JSON mẫu và hạ temperature xuống 0.1",
       "created_at": "2026-12-13T00:58:49+00:00",
       "langfuse_version": 2
+    },
+    {
+      "version": 3,
+      "digest": "sha256:a68cde59f1b28003",
+      "bundle_path": "release/bundles/v3-hotfix.yaml",
+      "model": "logix-mini",
+      "commit_message": "Đồng bộ naming camelCase theo Order API v2",
+      "created_at": "2026-12-13T02:10:26+00:00",
+      "langfuse_version": 3
     }
   ],
   "labels": {
@@ -37,6 +46,20 @@
       "to": 2,
       "at": "2026-12-13T01:00:14+00:00",
       "reason": "promoted (rel-11ed3acbb7)"
+    },
+    {
+      "label": "production",
+      "from": 2,
+      "to": 3,
+      "at": "2026-12-13T02:11:20+00:00",
+      "reason": "override emergency-promotion-v1: Sales yeu cau day hotfix khan cap trong dem (INC-2026-001)"
+    },
+    {
+      "label": "production",
+      "from": 3,
+      "to": 2,
+      "at": "2026-12-13T02:12:32+00:00",
+      "reason": "rollback: Hotfix v3 gay tool_error_rate 100% va tut priority_acc 20% do doi order_id thanh orderId (INC-2026-001)"
     }
   ]
 }
